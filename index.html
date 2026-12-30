@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BeevilleLand.com — 900 E Houston St</title>
+  <title>BeevilleLand.com</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
@@ -106,6 +106,15 @@
       transition: border-color 0.2s;
     }
     .link:hover { border-color: #e8c9a8; }
+    .link.featured {
+      background: #e8c9a8;
+      color: #1c1612;
+      padding: 0.6rem 1.4rem;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .link.featured:hover { background: #f0d4b8; }
     footer {
       text-align: center;
       padding: 3rem 1rem;
@@ -121,25 +130,20 @@
   <section class="hero">
     <div class="hero-content">
       <div class="eyebrow">BeevilleLand.com</div>
-      <h1>900 E Houston</h1>
-      <div class="location">Beeville, Texas</div>
+      <h1>Bee County Land</h1>
+      <div class="location">Property Research</div>
       <div class="scroll-hint">Scroll</div>
     </div>
   </section>
 
   <section class="below">
-    <h2>A quiet corner on Highway 59</h2>
+    <h2>Properties</h2>
     <p>
-      A 0.72-acre commercial parcel at the edge of Beeville’s medical district — open land, mature trees, and strong visibility along the main corridor through Bee County.
-    </p>
-    <p>
-      More on the property, maps, records, and context below.
+      Research pages for land and commercial parcels in Bee County.
     </p>
     <div class="links">
+      <a class="link featured" href="property.html">900 E Houston</a>
       <a class="link" href="video.html">Aerial Tour</a>
-      <a class="link" href="property.html">Property Details</a>
-      <a class="link" href="#maps">Maps & Aerials</a>
-      <a class="link" href="#records">Official Records</a>
     </div>
   </section>
 
