@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>900 E Houston St, Beeville, TX — BeevilleLand.com</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    :root {
+      --bg: #f8f6f3;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --accent: #b86b4a;
+      --muted: #6b6560;
+      --border: #e8e2db;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand { font-size: 0.9rem; color: var(--accent); font-weight: 600; letter-spacing: 0.5px; }
+    h1 { margin: 0.15rem 0 0.25rem; font-size: 1.75rem; }
+    .sub { color: var(--muted); margin: 0; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+    @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } }
+    #map { height: 420px; border-radius: 12px; border: 1px solid var(--border); }
+    .stats {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem;
+    }
+    .stat-big { font-size: 2.6rem; font-weight: 700; line-height: 1; }
+    .stat-label { color: var(--muted); margin-bottom: 1rem; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid #f0ebe6;
+      font-size: 0.98rem;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h2 { margin: 0 0 0.75rem; font-size: 1.15rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.5rem; }
+    .btn {
+      display: inline-block;
+      background: #f5ebe4;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .btn.primary { background: var(--accent); color: white; border-color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">BEEVILLELAND.COM</div>
+    <h1>900 E Houston St</h1>
+    <p class="sub">Beeville, TX 78102 · Commercial Corner · Highway 59 Corridor</p>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <div id="map"></div>
+      <div class="stats">
+        <div class="stat-big">0.72</div>
+        <div class="stat-label">ACRES · 31,370 sq ft</div>
+        <div class="row"><span class="label">Property ID</span><span>97896</span></div>
+        <div class="row"><span class="label">Geographic ID</span><span>10005-00330-00100-002013</span></div>
+        <div class="row"><span class="label">Owner</span><span>Macomber J C II</span></div>
+        <div class="row"><span class="label">Assessed Value</span><span>$82,500</span></div>
+        <div class="row"><span class="label">Legal</span><span style="text-align:right; max-width:55%;">A Burke Abst 5 Tr 33-1 .72 Ac</span></div>
+        <div class="row"><span class="label">Coordinates</span><span>28.40546, -97.73885</span></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Location Highlights</h2>
+        <p>Commercial corner lot on the Highway 59 corridor in the medical office / hospital district of Beeville. Strong visibility and access in the heart of Bee County’s commercial activity.</p>
+        <div class="links">
+          <a class="btn" href="https://earth.google.com/web/@28.40545957,-97.73885267,70.61774565a,142.79744461d,35y,-79.95179325h,59.99865353t,-0r" target="_blank">Google Earth 3D</a>
+          <a class="btn" href="https://gis.bisclient.com/beecad/" target="_blank">Bee CAD GIS</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Official Records</h2>
+        <p>Primary sources for verification and deeper research:</p>
+        <div class="links">
+          <a class="btn primary" href="https://esearch.beecad.org/" target="_blank">Bee CAD Property Search</a>
+          <a class="btn" href="https://www.zillow.com/homedetails/900-E-Houston-St-Beeville-TX-78102/304088572_zpid/?view=public" target="_blank">Zillow Listing</a>
+          <a class="btn" href="https://beecad.org/" target="_blank">Bee CAD Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    BeevilleLand.com · Single-property pitchbook · 900 E Houston St, Beeville, TX<br>
+    Data from Bee Central Appraisal District & public records · Not a legal survey
+  </footer>
+
+  <script>
+    const map = L.map('map').setView([28.40546, -97.73885], 17);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap',
+      maxZoom: 19
+    }).addTo(map);
+
+    L.marker([28.40546, -97.73885])
+      .addTo(map)
+      .bindPopup('<b>900 E Houston St</b><br>0.72 acres · Property ID 97896<br>Commercial Corner')
+      .openPopup();
+
+    // Approximate parcel outline (illustrative)
+    const outline = [
+      [28.40555, -97.73905],
+      [28.40555, -97.73865],
+      [28.40535, -97.73865],
+      [28.40535, -97.73905]
+    ];
+    L.polygon(outline, { color: '#b86b4a', weight: 2, fillOpacity: 0.15 }).addTo(map);
+  </script>
+</body>
+</html>
